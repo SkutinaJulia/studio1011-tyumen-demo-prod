@@ -250,6 +250,13 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 @media(max-width:960px) { .s-photos img { height:400px; } }
 @media(prefers-reduced-motion:reduce) { .s-reveal { opacity:1; transform:none; } }
 
+/* Mobile photo before form */
+@media(max-width:960px){
+  .s-hero__photo { display:block; position:relative; flex:none; margin-top:24px; min-height:0; }
+  .s-hero__photo img { position:static; display:block; width:100%; height:auto; aspect-ratio:auto; object-fit:contain; }
+  .s-hero__bg { display:none; }
+}
+
 /* Second photo demo: complete gallery and rental */
 .s-photos { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:24px; }
 .s-photos figure { grid-column:span 2; }
